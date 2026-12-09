@@ -1,0 +1,6 @@
+{
+  "name": "CPIML Liberation",
+  "description": "Official editorial, mobilization, community, and digital membership pass application for the Communist Party of India (Marxist-Leninist) Liberation and its affiliated mass organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

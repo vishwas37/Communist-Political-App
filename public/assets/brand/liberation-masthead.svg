@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" fill="none">
+  <rect width="320" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="6" x2="320" y2="6" stroke="#C8102E" stroke-width="2"/>
+  <text x="160" y="42" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="34" letter-spacing="3" fill="#111111">LIBERATION</text>
+  <line x1="0" y1="58" x2="320" y2="58" stroke="#111111" stroke-width="1"/>
+</svg>
